@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=Somu%20Mandal&fontSize=48&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Frontend%20%26%20Full-Stack%20Web%20Developer&descAlignY=60&descSize=18" width="100%" alt="Somu Mandal Header Banner" />
+<img src="./banner.svg" width="100%" alt="Somu Mandal Header Banner" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://somumandal.netlify.app">
@@ -73,10 +73,4 @@ Hi, I'm **Somu Mandal** — a final-year **B.Tech Computer Science & Engineering
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=somu1109&theme=tokyonight&hide_border=true&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
 </div>
